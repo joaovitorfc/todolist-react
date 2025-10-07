@@ -1,0 +1,14 @@
+
+
+.taskForm {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  align-items: center;
+}
+
+.taskForm input {
+  flex-grow: 1; 
+  margin-bottom: 0;
+  border: none;
+}
